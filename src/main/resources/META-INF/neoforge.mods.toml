@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="cds6150b"
+version="0.1.0"
+displayName="MC Machine Workshop"
+description='''
+在 CDS6150B 卧式车床上车出阶梯轴，再装到 X5032 立式升降台铣床上开槽、钻孔。工件保留加工轮廓，背包里按住 Shift 可查看立体预览。
+'''
+
+[[dependencies.cds6150b]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.268,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.cds6150b]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
