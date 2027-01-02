@@ -25,5 +25,9 @@
   "item.cds6150b.slotmill": "键槽铣刀 Ø10",
   "item.cds6150b.facemill": "面铣刀 Ø50",
   "item.cds6150b.ballmill": "球头铣刀 Ø16",
-  "item.cds6150b.milled": "铣削件"
+  "item.cds6150b.milled": "铣削件",
+  "block.cds6150b.bandsaw": "HB 260 卧式带锯床",
+  "block.cds6150b.bandsaw_cell": "HB 260 卧式带锯床",
+  "item.cds6150b.saw_band": "带锯条",
+  "block.cds6150b.roller": "HB 260 滚筒架"
 }

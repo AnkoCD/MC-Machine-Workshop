@@ -39,6 +39,8 @@ public class Lathe {
 
     public Lathe(IEventBus bus) {
         Mill.init(bus);
+        Saw.init(bus);
+        Roller.init();
         Parts.RECIPES.register(bus);bus.addListener(Body::register);
         BLOCKS.register(bus);
         ITEMS.register(bus);
@@ -49,6 +51,9 @@ public class Lathe {
         if (event.getTabKey()==CreativeModeTabs.FUNCTIONAL_BLOCKS) {
             event.accept(ITEM.get());
             event.accept(Mill.ITEM.get());
+            event.accept(Saw.ITEM.get());
+            event.accept(Roller.ITEM.get());
+            event.accept(Saw.BAND.get());
             for(var bit:Mill.BITS)if(bit!=Parts.DRILL)event.accept(bit.get());event.accept(Parts.METAL.get());for(var tool:Parts.TOOLS)event.accept(tool.get());
 
         }

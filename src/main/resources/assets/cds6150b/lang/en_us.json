@@ -25,5 +25,9 @@
   "item.cds6150b.slotmill": "Slotmill",
   "item.cds6150b.facemill": "Facemill",
   "item.cds6150b.ballmill": "Ballmill",
-  "item.cds6150b.milled": "Milled"
+  "item.cds6150b.milled": "Milled",
+  "block.cds6150b.bandsaw": "HB 260 Horizontal Band Saw",
+  "block.cds6150b.bandsaw_cell": "HB 260 Horizontal Band Saw",
+  "item.cds6150b.saw_band": "Band Saw Blade",
+  "block.cds6150b.roller": "HB 260 Roller stand"
 }
